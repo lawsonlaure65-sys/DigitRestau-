@@ -1,0 +1,27 @@
+{
+  "short_name": "DigitRestau",
+  "name": "DigitRestau - Restaurant & Traiteur Premium",
+  "description": "DigitRestau : Restaurant Africain & Service Traiteur à Niamey. Commandez vos plats préférés et faites-vous livrer rapidement.",
+  "icons": [
+    {
+      "src": "https://i.ibb.co/WWHPStfL/1759863774896.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "https://i.ibb.co/WWHPStfL/1759863774896.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "start_url": "/",
+  "background_color": "#1c1917",
+  "theme_color": "#f97316",
+  "display": "standalone",
+  "orientation": "portrait",
+  "scope": "/",
+  "lang": "fr-FR",
+  "categories": ["food", "shopping", "lifestyle"]
+}
